@@ -1,0 +1,194 @@
+
+/* Styles for the Discover page */
+
+.page-title {
+    text-align: center;
+    color: #123b35;
+    margin-bottom: 1rem;
+}
+
+/* Introduction section */
+.discover-intro {
+    background-color: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.discover-intro h2 {
+    color: #123b35;
+}
+
+/* Message for returning visitors */
+.visit-message {
+    background-color: #f5f3ed;
+    border-left: 4px solid #d5a43a;
+    padding: 1rem;
+    margin: 1rem 0;
+    font-weight: bold;
+}
+
+/* Places displayed on the page */
+.discover-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.place-card {
+    background-color: #fff;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.place-card h2 {
+    color: #123b35;
+    margin-top: 0;
+}
+
+.place-card figure {
+    margin: 0 0 1rem;
+}
+
+.place-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    height: auto;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.place-card address {
+    font-style: normal;
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+}
+
+.place-card p {
+    line-height: 1.5;
+}
+
+/* Learn More button */
+.learn-more {
+    display: inline-block;
+    background-color: #123b35;
+    color: #fff;
+    padding: 0.7rem 1rem;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+
+.learn-more:hover,
+.learn-more:focus {
+    background-color: #d5a43a;
+    color: #252b30;
+}
+
+/* Mobile layout: 320px to 640px */
+@media screen and (max-width: 640px) {
+    main {
+        display: grid;
+        grid-template-areas:
+            "title"
+            "intro"
+            "visit"
+            "places";
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .page-title {
+        grid-area: title;
+    }
+
+    .discover-intro {
+        grid-area: intro;
+    }
+
+    .visit-message {
+        grid-area: visit;
+    }
+
+    .discover-grid {
+        grid-area: places;
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Tablet layout: 641px to 1024px */
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+    main {
+        display: grid;
+        grid-template-areas:
+            "title title"
+            "intro intro"
+            "visit places";
+        grid-template-columns: 1fr 2fr;
+        gap: 1rem;
+    }
+
+    .page-title {
+        grid-area: title;
+    }
+
+    .discover-intro {
+        grid-area: intro;
+    }
+
+    .visit-message {
+        grid-area: visit;
+        align-self: start;
+    }
+
+    .discover-grid {
+        grid-area: places;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop layout: 1025px and above */
+@media screen and (min-width: 1025px) {
+    main {
+        display: grid;
+        grid-template-areas:
+            "title title title"
+            "intro intro visit"
+            "places places places";
+        grid-template-columns: 2fr 2fr 1fr;
+        gap: 1.5rem;
+    }
+
+    .page-title {
+        grid-area: title;
+    }
+
+    .discover-intro {
+        grid-area: intro;
+    }
+
+    .visit-message {
+        grid-area: visit;
+        align-self: start;
+    }
+
+    .discover-grid {
+        grid-area: places;
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Image effect on devices that support hover */
+@media (hover: hover) and (min-width: 1025px) {
+    .place-card img {
+        transition: transform 0.3s ease;
+    }
+
+    .place-card img:hover {
+        transform: scale(1.04);
+    }
+}
