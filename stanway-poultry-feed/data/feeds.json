@@ -1,0 +1,93 @@
+
+[
+    {
+        "name": "Maize",
+        "category": "Energy source",
+        "purpose": "Provides energy",
+        "description": "Maize is a major energy ingredient used in poultry feed."
+    },
+    {
+        "name": "Soybean Meal",
+        "category": "Protein source",
+        "purpose": "Supports growth",
+        "description": "Soybean meal supplies protein needed for muscle development."
+    },
+    {
+        "name": "Fish Meal",
+        "category": "Protein source",
+        "purpose": "Provides animal protein",
+        "description": "Fish meal is used to improves the protein content of feed."
+    },
+    {
+        "name": "Wheat Bran",
+        "category": "Fibre source",
+        "purpose": "Adds fibre and also helps in overall growth.",
+        "description": "Wheat bran is a by-product of wheat processing."
+    },
+    {
+        "name": "Groundnut Cake",
+        "category": "Protein source",
+        "purpose": "Supports growth",
+        "description": "Groundnut cake is a protein-rich by-product of oil extraction."
+    },
+    {
+        "name": "Palm Kernel Cake",
+        "category": "Fibre source",
+        "purpose": "Adds energy and fibre",
+        "description": "Palm kernel cake is obtained after extracting oil from palm kernels."
+    },
+    {
+        "name": "Limestone",
+        "category": "Mineral source",
+        "purpose": "Supports bone and eggshell development",
+        "description": "Limestone supplies calcium for poultry."
+    },
+    {
+        "name": "Bone Meal",
+        "category": "Mineral source",
+        "purpose": "Supports bone development",
+        "description": "Bone meal provides calcium and phosphorus."
+    },
+    {
+        "name": "Dicalcium Phosphate",
+        "category": "Mineral source",
+        "purpose": "Provides phosphorus and calcium",
+        "description": "It is used to meet the mineral needs of growing birds."
+    },
+    {
+        "name": "Vegetable Oil",
+        "category": "Energy source",
+        "purpose": "Increases energy content in the feeds thereeby helping keep warm.",
+        "description": "Vegetable oil provides concentrated energy in poultry feed."
+    },
+    {
+        "name": "Salt",
+        "category": "Mineral source",
+        "purpose": "Supports electrolyte balance",
+        "description": "Salt supplies sodium and chloride in controlled amounts."
+    },
+    {
+        "name": "Methionine",
+        "category": "Amino acid",
+        "purpose": "Supports protein use",
+        "description": "Methionine is an essential amino acid used in poultry diets."
+    },
+    {
+        "name": "Lysine",
+        "category": "Amino acid",
+        "purpose": "Supports muscle growth",
+        "description": "Lysine is an essential amino acid needed for growth."
+    },
+    {
+        "name": "Vitamin Premix",
+        "category": "Vitamin source",
+        "purpose": "Supports normal body functions",
+        "description": "A vitamin premix supplies vitamins needed by poultry."
+    },
+    {
+        "name": "Mineral Premix",
+        "category": "Mineral source",
+        "purpose": "Supports health and development",
+        "description": "A mineral premix supplies important trace minerals."
+    }
+]

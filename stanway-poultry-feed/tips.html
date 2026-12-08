@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Read practical poultry feeding tips about clean water, feeding routines, feed storage and managing poultry feed costs.">
+    <meta name="author" content="Stanley Ihimjekwe">
+
+    <meta property="og:title" content="Feeding Tips | Stanway Poultry Feed Guide">
+    <meta property="og:description" content="Simple feeding practices for healthy poultry.">
+    <meta property="og:type" content="website">
+
+    <title>Feeding Tips | Stanway Poultry Feed Guide</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/tips.js" type="module"></script>
+</head>
+
+<body>
+    <header>
+        <a class="site-brand" href="index.html">
+            <img src="images/logo.svg" alt="" width="45" height="45">
+            <span>Stanway Poultry Feed Guide</span>
+        </a>
+
+        <button id="menu-button" aria-label="Open navigation menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav id="main-nav">
+            <a href="index.html">Home</a>
+            <a href="feeds.html">Feed Guide</a>
+            <a href="tips.html" aria-current="page">Feeding Tips</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <h1>Feeding Tips for Poultry Farmers</h1>
+            <p>
+                Good feeding practices can help chickens grow well and stay
+                healthy. Here are some simple things poultry farmers should
+                keep in mind.
+            </p>
+        </section>
+
+        <section class="tips-section">
+            <h2>Some Useful Feeding Practices</h2>
+
+            <div class="tips-grid">
+                <article class="tip-card">
+                    <h3>Provide Clean Water</h3>
+                    <p>
+                        Chickens should always have access to clean drinking
+                        water. Wash drinkers regularly to keep them clean.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Store Feed Properly</h3>
+                    <p>
+                        Keep poultry feed in a dry and well-ventilated place.
+                        Protect it from moisture, pests and contamination.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Follow Feeding Stages</h3>
+                    <p>
+                        Use feed that is suitable for the age and type of
+                        your birds. Their nutritional needs change as they grow.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Check Feed Quality</h3>
+                    <p>
+                        Do not give birds feed that smells bad, looks mouldy
+                        or has been contaminated.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Avoid Feed Wastage</h3>
+                    <p>
+                        Use suitable feeders and avoid filling them too much.
+                        This can help reduce unnecessary feed loss.
+                    </p>
+                </article>
+
+                <article class="tip-card">
+                    <h3>Observe Your Birds</h3>
+                    <p>
+                        Pay attention to how your birds eat, drink and behave.
+                        Changes may indicate a feeding or health problem.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="extra-info">
+            <h2>Need More Information?</h2>
+            <p>
+                Learn more about common poultry feed ingredients and their
+                uses before making feeding decisions.
+            </p>
+            <a class="primary-button" href="feeds.html">View Feed Ingredients</a>
+        </section>
+
+        <section class="feeding-guide">
+            <h2>More About Poultry Feeding</h2>
+            <p>
+                Open this guide for a few additional points to consider
+                when managing poultry feed.
+            </p>
+            <button id="open-modal" class="primary-button" type="button">
+                Read More
+            </button>
+        </section>
+
+        <dialog id="feeding-modal" aria-labelledby="modal-title">
+            <h2 id="modal-title">Managing Poultry Feed</h2>
+            <p>
+                Good poultry feeding involves more than choosing ingredients.
+                Farmers should consider the age of their birds, feed quality,
+                clean water and proper storage.
+            </p>
+            <p>
+                It is also important to avoid sudden changes in feed and to
+                follow balanced feeding recommendations for the type of birds
+                being raised.
+            </p>
+            <button id="close-modal" type="button">Close</button>
+        </dialog>
+        <section class="feedback-section">
+    <h2>Share Your Feedback</h2>
+    <p>Tell us what you would like to learn more about.</p>
+
+    <form action="form-action.html" method="get">
+        <label for="visitor-name">Your Name</label>
+        <input type="text" id="visitor-name" name="name" required>
+
+        <label for="visitor-email">Email Address</label>
+        <input type="email" id="visitor-email" name="email" required>
+
+        <label for="feeding-topic">Topic You Are Interested In</label>
+        <select id="feeding-topic" name="topic" required>
+            <option value="">Select a topic</option>
+            <option value="Broiler feeding">Broiler feeding</option>
+            <option value="Layer feeding">Layer feeding</option>
+            <option value="Feed ingredients">Feed ingredients</option>
+            <option value="Feed cost management">Feed cost management</option>
+        </select>
+
+        <button type="submit" class="primary-button">Submit Feedback</button>
+    </form>
+</section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Stanway Poultry Feed Guide</p>
+        <p>Stanley Ihimjekwe | WDD 231</p>
+        <a href="attributions.html">Attributions</a>
+        <a href="video.html">Project Video</a>
+    </footer>
+</body>
+</html>

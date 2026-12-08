@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Attributions and acknowledgements for Stanway Poultry Feed Guide website.">
+    <meta name="author" content="Stanley Ihimjekwe">
+
+    <title>Attributions | Stanway Poultry Feed Guide</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+</head>
+
+<body>
+    <header>
+        <a class="site-brand" href="index.html">
+            <img src="images/logo.svg" alt="" width="45" height="45">
+            <span>Stanway Poultry Feed Guide</span>
+        </a>
+
+        <nav id="main-nav">
+            <a href="index.html">Home</a>
+            <a href="feeds.html">Feed Guide</a>
+            <a href="tips.html">Feeding Tips</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <h1>Attributions</h1>
+            <p>Resources and acknowledgements for this website.</p>
+        </section>
+
+        <section class="welcome">
+            <h2>Content</h2>
+            <p>
+                The written content, feeding tips, website layout and
+                ingredient descriptions was prepared by Stanley Ihimjekwe a student software development in BYU-Idalo.
+            </p>
+
+            <h2>Images and Graphics</h2>
+            <p>
+                The website logo and favicon id designed for the
+                Stanway Poultry Feed Guide project.
+            </p>
+
+            <h2>Data</h2>
+            <p>
+                The poultry feed ingredient information is presented
+                for general educational purposes.
+            </p>
+
+            <h2>Development</h2>
+            <p>
+                HTML, CSS and JavaScript was used to build this website.
+                The ingredient information is loaded from a local JSON file.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Stanway Poultry Feed Guide</p>
+        <p>Stanley Ihimjekwe | WDD 231</p>
+        <a href="index.html">Home</a>
+        <a href="video.html">Project Video</a>
+    </footer>
+
+    <script>
+        document.querySelector("#current-year").textContent =
+            new Date().getFullYear();
+    </script>
+</body>
+</html>

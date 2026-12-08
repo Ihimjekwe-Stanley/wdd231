@@ -1,0 +1,73 @@
+
+/* Styles for tablets and larger screens */
+@media screen and (min-width: 700px) {
+
+    /* Arrange the header items in one row */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 5%;
+    }
+
+    /* Hide the menu button on larger screens */
+    #menu-button {
+        display: none;
+    }
+
+    /* Show the navigation links in a row */
+    #main-nav {
+        display: flex;
+        flex-direction: row;
+        gap: 0.5rem;
+    }
+
+    #main-nav a {
+        padding: 0.7rem 1rem;
+        border-radius: 5px;
+    }
+
+    /* Add more space around the main content */
+    main {
+        margin: 2rem auto;
+    }
+
+    /* Give the welcome section more room */
+    .hero {
+        padding: 4rem 2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    /* Display the home page cards in three columns */
+    .feature-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .welcome,
+    .home-features,
+    .daily-tip {
+        padding: 2rem;
+    }
+
+    /* Display feed ingredients in three columns */
+    .feed-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .page-intro {
+        padding: 2.5rem;
+    }
+
+    /* Display feeding tips in three columns */
+    .tips-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .extra-info,
+    .feeding-guide {
+        padding: 2rem;
+    }
+}
